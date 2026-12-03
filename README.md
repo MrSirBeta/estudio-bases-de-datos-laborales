@@ -1,6 +1,6 @@
 # Estudio de bases de datos laborales
 
-Este repositorio presenta un ejercicio de exploración y análisis de datos laborales clasificados como accidentes de trabajo e incidentes de trabajo (AT/IT). El notebook practica la carga, limpieza, agrupación y visualización de registros.
+Este repositorio presenta un ejercicio de exploración y análisis de registros laborales AT/IT. El notebook practica la carga, limpieza, agrupación y visualización de datos.
 
 ## Contenido
 
